@@ -1,4 +1,4 @@
-// Old vs new: measures the original SecureVault stack (AES-256-GCM, RSA-OAEP
+// Old vs new: measures the original stack (AES-256-GCM, RSA-OAEP
 // 2048, PBKDF2) against the new one (XChaCha20-Poly1305, X25519 + HKDF,
 // Argon2id). Both run on this device, in this browser, so the numbers are real.
 import { xchacha20poly1305 } from "@noble/ciphers/chacha.js";

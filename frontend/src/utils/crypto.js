@@ -1,5 +1,5 @@
 // ============================================================
-// SecureVault v2 - Cryptography layer
+// CipherNest v2 - Cryptography layer
 //
 //   File encryption     XChaCha20-Poly1305 (256-bit key, 192-bit nonce)
 //   Key agreement       X25519 (ephemeral-static, "sealed box" style)

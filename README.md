@@ -1,6 +1,6 @@
-# SecureVault
+# CipherNest
 
-SecureVault is a browser-based encrypted file vault. Files are encrypted on the user's device before upload, so the server only ever stores ciphertext, public keys and wrapped keys. Two users can share a file without sharing a password.
+CipherNest is a browser-based encrypted file vault. Files are encrypted on the user's device before upload, so the server only ever stores ciphertext, public keys and wrapped keys. Two users can share a file without sharing a password.
 
 ## Cryptography (v2)
 
@@ -52,7 +52,7 @@ Set `VITE_API_URL` in the frontend environment if the API is not at `http://loca
 
 ## Storage
 
-The default `STORAGE_DRIVER=local` keeps encrypted blobs under `backend/uploads`. To use private AWS S3, set `STORAGE_DRIVER=s3`, `AWS_REGION`, `S3_BUCKET`, `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` in `backend/.env`, and attach `aws/securevault-s3-policy.json` to the IAM identity. The app uploads ciphertext only. Do not commit `.env`.
+The default `STORAGE_DRIVER=local` keeps encrypted blobs under `backend/uploads`. To use private AWS S3, set `STORAGE_DRIVER=s3`, `AWS_REGION`, `S3_BUCKET`, `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` in `backend/.env`, and attach `aws/ciphernest-s3-policy.json` to the IAM identity. The app uploads ciphertext only. Do not commit `.env`.
 
 ## Security boundaries
 

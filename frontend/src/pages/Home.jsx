@@ -65,7 +65,7 @@ function Hero() {
           Your files lock in your browser. <span className="text-bone-faint">Nobody else holds the key.</span>
         </h1>
         <p className="mt-7 max-w-[34rem] text-[1.08rem] leading-relaxed text-bone-dim">
-          SecureVault encrypts every file on your device before it uploads. The server keeps ciphertext it cannot read, and you can share a file with one person without sharing a password.
+          CipherNest encrypts every file on your device before it uploads. The server keeps ciphertext it cannot read, and you can share a file with one person without sharing a password.
         </p>
         <div className="mt-9 flex flex-wrap gap-3">
           <Link to="/register" className="btn btn-brass !px-6 !py-3.5">Create your vault <ArrowRight size={17} /></Link>
@@ -240,7 +240,7 @@ export default function Home() {
         <Closing />
       </main>
       <footer className="border-t border-[var(--line)] px-5 py-8 text-center text-xs text-bone-faint">
-        SecureVault is a learning project and has not had an independent security review.
+        CipherNest is a learning project and has not had an independent security review.
       </footer>
     </div>
   );

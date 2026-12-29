@@ -17,7 +17,7 @@ router.get("/lookup", protect, async (req, res) => {
   const email = typeof req.query.email === "string" ? req.query.email.trim().toLowerCase() : "";
   if (!email) return res.status(400).json({ success: false, message: "Enter the recipient's email address" });
   const user = await User.findOne({ email }).select("name email publicKey");
-  if (!user) return res.status(404).json({ success: false, message: "No SecureVault account uses this email" });
+  if (!user) return res.status(404).json({ success: false, message: "No CipherNest account uses this email" });
   if (user._id.equals(req.user._id)) {
     return res.status(400).json({ success: false, message: "That is your own account" });
   }

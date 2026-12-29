@@ -26,7 +26,7 @@ app.use(express.json({ limit: "2mb" }));
 app.get("/", (req, res) => {
   res.status(200).json({
     success: true,
-    message: "SecureVault Backend is Running",
+    message: "CipherNest Backend is Running",
   });
 });
 

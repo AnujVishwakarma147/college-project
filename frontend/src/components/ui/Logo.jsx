@@ -22,9 +22,9 @@ export function DialMark({ size = 30, className = "" }) {
 
 export default function Logo({ to = "/", size = 30 }) {
   return (
-    <Link to={to} className="inline-flex items-center gap-2.5" aria-label="SecureVault home">
+    <Link to={to} className="inline-flex items-center gap-2.5" aria-label="CipherNest home">
       <DialMark size={size} />
-      <span className="serif text-[1.35rem] leading-none tracking-tight">SecureVault</span>
+      <span className="serif text-[1.35rem] leading-none tracking-tight">CipherNest</span>
     </Link>
   );
 }
